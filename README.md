@@ -92,4 +92,4 @@ History Page:
 
 Summary
 
-We have successfully created the expense tracker project in python. We learned a variety of concepts while making this project.
+I have successfully created the expense tracker project in python. We learned a variety of concepts while making this project.
