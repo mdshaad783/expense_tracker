@@ -138,7 +138,16 @@ EMAIL_USE_TLS = True
 EMAIL_HOST_USER = ''
 EMAIL_HOST_PASSWORD = ''
 
-MEDIA_ROOT = os.path.join(BASE_DIR,'static/img')
-MEDIA_URL = '/img/'
+# MEDIA_ROOT = os.path.join(BASE_DIR,'static/img')
+# MEDIA_URL = '/img/'
+# Media files (Uploaded by users)
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+MEDIA_URL = '/media/'
+# Session timeout: auto logout after 10 minutes (600 seconds)
+SESSION_COOKIE_AGE = 600  # 10 minutes in seconds
+SESSION_SAVE_EVERY_REQUEST = True  # reset timer on each request
 
-
+CSRF_TRUSTED_ORIGINS = [
+    'http://127.0.0.1:8000',
+    'http://localhost:8000'
+]
