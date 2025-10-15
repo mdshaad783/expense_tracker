@@ -93,3 +93,16 @@ body{
     font-weight: 600;
     color: #0062cc;
 }
+
+/* newly added css */
+
+.btn-back {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.btn-back:hover {
+    background-color: #0056b3;
+}

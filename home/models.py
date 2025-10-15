@@ -34,12 +34,14 @@ class Addmoney_info(models.Model):
         db_table:'addmoney'
         
 class UserProfile(models.Model):
-    user = models.OneToOneField(User,on_delete=models.CASCADE)
-    profession = models.CharField(max_length = 10, choices=PROFESSION_CHOICES)
-    Savings = models.IntegerField( null=True, blank=True)
-    income = models.BigIntegerField(null=True, blank=True)
-    image = models.ImageField(upload_to='profile_image',blank=True)
-    def __str__(self):
-       return self.user.username
-   
+    user = models.OneToOneField(User, on_delete=models.CASCADE)
+    profession = models.CharField(max_length=100, blank=True)
+    income = models.FloatField(default=0)
+    Savings = models.FloatField(default=0)
+    profile_image = models.ImageField(upload_to='profile_pics/', default='default.jpg')
+
+    def _str_(self):
+        return self.user.username
+
+
 
