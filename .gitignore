@@ -11,3 +11,25 @@ db.sqlite3
 
 # Other unnecessary files
 *.log
+
+
+# Environment & Secrets
+.env
+*.env
+venv/
+env/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django local database & user uploads
+db.sqlite3
+media/
+
+# Other unnecessary files
+*.log
+.vscode/
+.DS_Store
